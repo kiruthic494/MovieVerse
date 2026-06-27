@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MovieVerse</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header>
+  <div class="logo">MovieVerse</div>
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#trending">Trending</a></li>
+      <li><a href="#latest">Latest</a></li>
+      <li><a href="#toprated">Top Rated</a></li>
+      <li><a href="#languages">Languages</a></li>
+    </ul>
+  </nav>
+  <button class="btn">Login</button>
+</header>
+<!-- HERO -->
+<section class="hero">
+  <h1>Discover & Review Movies</h1>
+  <p>Explore Tamil and world cinema with ratings and reviews</p>
+</section>
+<!-- TRENDING -->
+<section id="trending" class="section">
+  <h2>Trending Movies</h2>
+  <div class="grid">
+    <div class="movie-card" onclick="openModal('Leo','https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbtgs7t10udqgnSNNwS78LglX0i_6GeH-oMB2LImCSReUe4c_t','Tamil action blockbuster starring Vijay')">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbtgs7t10udqgnSNNwS78LglX0i_6GeH-oMB2LImCSReUe4c_t">
+      <h3>Leo</h3>
+      <span class="heart" onclick="event.stopPropagation(); toggleFav(this,'Leo')">❤</span>
+    </div>
+    <div class="movie-card" onclick="openModal('Vikram','https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQePndb2bpcl_w5Gmz1o2HYpcpuAALl_jJ-XvYz-IvbdDUr5K1i','Kamala Haasan action thriller')">
+      <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQePndb2bpcl_w5Gmz1o2HYpcpuAALl_jJ-XvYz-IvbdDUr5K1i">
+      <h3>Vikram</h3>
+      <span class="heart" onclick="event.stopPropagation(); toggleFav(this,'Vikram')">❤</span>
+    </div>
+    <div class="movie-card" onclick="openModal('Master','https://image.tmdb.org/t/p/w500/8k9LQ.jpg','Vijay vs Vijay Sethupathi action drama')">
+      <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYQfIvAL9hPymsSd5nyOo7raJ-Gp0IGwikhGrecXP5Hc6B2EL-">
+      <h3>Master</h3>
+      <span class="heart" onclick="event.stopPropagation(); toggleFav(this,'Master')">❤</span>
+    </div>
+    <div class="movie-card" onclick="openModal('Jailer','https://image.tmdb.org/t/p/w500/9kJailer.jpg','Rajinikanth action entertainer')">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFEE4JfpYRGUJjdqrr_T4M1w6LrQJ_vWgI8amXlOcMfAdXj9MU">
+      <h3>Jailer</h3>
+      <span class="heart" onclick="event.stopPropagation(); toggleFav(this,'Jailer')">❤</span>
+    </div>
+  </div>
+</section>
+<!-- LATEST -->
+<section id="latest" class="section dark">
+  <h2>Latest Movies</h2>
+  <div class="grid">
+    <div class="movie-card" onclick="openModal('Maaveeran','https://image.tmdb.org/t/p/w500/maaveeran.jpg','Tamil fantasy action film')">
+      <img src="https://upload.wikimedia.org/wikipedia/en/5/55/Maaveeran_2023_poster.jpg">
+      <h3>Maaveeran</h3>
+      <span class="heart" onclick="event.stopPropagation(); toggleFav(this,'Maaveeran')">❤</span>
+    </div>
+    <div class="movie-card" onclick="openModal('Viduthalai','https://image.tmdb.org/t/p/w500/viduthalai.jpg','Vetri Maaran political drama')">
+      <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwux9wapCXMTP37iffVezu3-RkQxh4R7Hv6Nr_NCLUzWHNA0eM">
+      <h3>Viduthalai</h3>
+      <span class="heart" onclick="event.stopPropagation(); toggleFav(this,'Viduthalai')">❤</span>
+    </div>
+    <div class="movie-card" onclick="openModal('Mark Antony','https://image.tmdb.org/t/p/w500/markantony.jpg','Time travel action comedy')">
+      <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3KsAlOOMLUbtszayZUaP_07FIQ3vxQZ9cBSsv3R-Q8V02w002">
+      <h3>Mark Antony</h3>
+      <span class="heart" onclick="event.stopPropagation(); toggleFav(this,'Mark Antony')">❤</span>
+    </div>
+    <div class="movie-card" onclick="openModal('vidaamuyarchi','https://image.tmdb.org/t/p/w500/leoott.jpg','Action/Thriller')">
+      <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTWr2qMdjAE9jMoqvEpY733FLPVXTJ24hqVgqbzRG3HM263hAv">
+      <h3>vidaamuyarchi</h3>
+      <span class="heart" onclick="event.stopPropagation(); toggleFav(this,'Leo OTT')">❤</span>
+    </div>
+  </div>
+</section>
+<!-- TOP RATED -->
+<section id="toprated" class="section">
+  <h2>Top Rated Movies</h2>
+  <div class="grid">
+    <div class="movie-card" onclick="openModal('Soorarai Pottru','https://image.tmdb.org/t/p/w500/soorarai.jpg','Best inspirational Tamil movie')">
+      <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCXOxUOCiYN2CYVeh4xkeU-o0BlKPp42zFAaauf3rYrAfo3qsR">
+      <h3>Soorarai Pottru</h3>
+      <span class="heart" onclick="event.stopPropagation(); toggleFav(this,'Soorarai Pottru')">❤</span>
+    </div>
+    <div class="movie-card" onclick="openModal('96','https://image.tmdb.org/t/p/w500/96.jpg','Romantic classic Tamil film')">
+      <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJi8r3p1ofcc8GwLAjqrENm2YYAOTGOHSnc7jV9UMtSpR1k12D">
+      <h3>96</h3>
+      <span class="heart" onclick="event.stopPropagation(); toggleFav(this,'96')">❤</span>
+    </div>
+    <div class="movie-card" onclick="openModal('Vikram Vedha','https://image.tmdb.org/t/p/w500/vv.jpg','Crime thriller Tamil movie')">
+      <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQj86HHfichvt1UEP0nnNnFFZukF11FSVvQB-1Rh2-zcTxX0haG">
+      <h3>Vikram Vedha</h3>
+      <span class="heart" onclick="event.stopPropagation(); toggleFav(this,'Vikram Vedha')">❤</span>
+    </div>
+    <div class="movie-card" onclick="openModal('Pariyerum Perumal','https://image.tmdb.org/t/p/w500/pp.jpg','Social drama Tamil film')">
+      <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAGlhQlIb6cTIalacOcjqppuH26i5oAv8nY4D6lCUBIWjRf-Ik">
+      <h3>Pariyerum Perumal</h3>
+      <span class="heart" onclick="event.stopPropagation(); toggleFav(this,'Pariyerum Perumal')">❤</span>
+    </div>
+  </div>
+</section>
+<!-- LANGUAGES -->
+<section id="languages" class="section dark">
+  <h2>Languages</h2>
+  <div class="lang-grid">
+    <div class="lang">Tamil</div>
+    <div class="lang">English</div>
+    <div class="lang">Hindi</div>
+    <div class="lang">Telugu</div>
+    <div class="lang">Korean</div>
+    <div class="lang">Japanese</div>
+  </div>
+</section>
+<!-- FOOTER -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-box">
+      <h3>MovieVerse</h3>
+      <p>A modern movie review platform for discovering Tamil and global cinema.</p>
+    </div>
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <a href="#">Home</a>
+      <a href="#trending">Trending</a>
+      <a href="#latest">Latest</a>
+      <a href="#toprated">Top Rated</a>
+    </div>
+    <div class="footer-box">
+      <h3>Address</h3>
+      <p>Coimbatore, Tamil Nadu, India</p>
+    </div>
+    <div class="footer-box">
+      <h3>Social</h3>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">YouTube</a>
+      <a href="#">Twitter</a>
+    </div>
+  </div>
+  <div class="copyright">
+    © 2026 MovieVerse
+  </div>
+</footer>
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <h2 id="mTitle"></h2>
+    <p id="mDesc"></p>
+    <button onclick="addWatchlist()">Add to Watchlist</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
